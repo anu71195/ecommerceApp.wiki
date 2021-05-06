@@ -1,1 +1,7 @@
-Welcome to Admin flows
+1. ### [Admin navigation flow](#admin-navigation-flow-1)
+1. ### [Add product flow](#add-product-flow-1)
+1. ### [Edit product flow](#edit-product-flow-1)
+1. ### [Delete product flow](#delete-product-flow-1)
+1. ### [Orders flow](#orders-flow-1)
+1. ### [Functions flow](#functions-flow-1)
+1. ### [Developer flow](#developer-flow-1)
