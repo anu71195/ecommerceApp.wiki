@@ -1,3 +1,4 @@
+## Admin flows
 1. ### [Admin navigation flow](https://github.com/anu71195/ecommerceApp/wiki/Admin-navigation-flow)
 1. ### [Add product flow](https://github.com/anu71195/ecommerceApp/wiki/Add-product-flow)
 1. ### [Edit product flow](https://github.com/anu71195/ecommerceApp/wiki/Edit-product-flow)
