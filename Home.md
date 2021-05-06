@@ -29,8 +29,8 @@
         <td style="text-align: center;"width=30%;">Home screen</td>
         <td style="text-align: center;"width=30%;">Logout option</td>
    </tr>
-   <tr>
-        <td>![](images/normalFlow/loginScreen.PNG)</td>
+   <tr> 
+        <td><img style="text-align: center;" src="images/normalFlow/loginScreen.PNG" width="240"></td>
         <td><img style="text-align: center;" src="images/normalFlow/home.PNG" width="240"></td>
         <td><img style="text-align: center;" src="images/normalFlow/logout.PNG" width="240"></td>
    </tr>
