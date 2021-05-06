@@ -2,7 +2,7 @@
 
 ## Table of contents
 1. ### [Client flows](https://github.com/anu71195/ecommerceApp/wiki/Client-Flows)
-   1. #### [Client flow without interruptions](#client-flow-without-interruptions-1)
+   1. #### [Client flow without interruptions](https://github.com/anu71195/ecommerceApp/wiki/Client-flow-without-interruptions)
    1. #### [User order flow](#user-order-flow-1) 
    1. #### [Empty cart flow](#empty-cart-flow-1)
    1. #### [Profile fields](#profile-fields-1)
