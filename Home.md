@@ -30,7 +30,7 @@
         <td style="text-align: center;"width=30%;">Logout option</td>
    </tr>
    <tr> 
-        <td><img style="text-align: center;" src="images/normalFlow/loginScreen.PNG" width="240"></td>
+        <td><img style="text-align: center;" src="https://github.com/anu71195/ecommerceApp/blob/master/images/normalFlow/loginScreen.PNG" width="240"></td>
         <td><img style="text-align: center;" src="images/normalFlow/home.PNG" width="240"></td>
         <td><img style="text-align: center;" src="images/normalFlow/logout.PNG" width="240"></td>
    </tr>
