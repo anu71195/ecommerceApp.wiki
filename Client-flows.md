@@ -1,3 +1,4 @@
+## Client flows
 1. ### [Client flow without interruptions](https://github.com/anu71195/ecommerceApp/wiki/Client-flow-without-interruptions)
 1. ### [User order flow](https://github.com/anu71195/ecommerceApp/wiki/User-order-flow) 
 1. ### [Empty cart flow](https://github.com/anu71195/ecommerceApp/wiki/Empty-cart-flow)
